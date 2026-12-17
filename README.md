@@ -1,6 +1,6 @@
 # Laya for Samsung Tizen Smart TVs
 
-An independent, television-tailored music application inspired by the open-source [Laya](https://github.com/impin2rex/Laya) project, designed from the ground up for **Samsung Smart TVs running Tizen OS** (including modern 2026 Mini LED models such as the **Samsung UA55M2EHAULXL**).
+An independent, television-tailored music application inspired by the open-source [Laya](https://github.com/impin2rex/Laya) project, built for **Samsung Smart TVs running Tizen OS** (including modern 2026 Mini LED models such as the **Samsung UA55M2EHAULXL**).
 
 ---
 
@@ -17,7 +17,7 @@ An independent, television-tailored music application inspired by the open-sourc
   * Tizen TV input device API registration for hardware remote media keys: `Play`, `Pause`, `Play/Pause`, `FastForward`, `Rewind`, `Next`, `Previous`.
   * Dedicated Samsung Back/Return key (KeyCode `10009`) handler managing overlay dismissals and view hierarchies without exiting abruptly.
 
-* **Rich Music Discovery & InnerTube Provider:**
+* **Music Discovery & InnerTube Provider:**
   * YouTube Music InnerTube client architecture with support for Home shelves ("Quick Picks", "Trending Now", "Relax & Focus"), Search, and Stream resolution.
   * Curated audio catalogue and offline fallbacks ensuring instant, reliable playback under any network condition.
 
@@ -36,7 +36,7 @@ An independent, television-tailored music application inspired by the open-sourc
 * **Persistent Local Library:**
   * Favorites and Recent listening history saved directly to TV local storage (`localStorage`).
 
-* **Seamless Mini-Player:**
+* **Persistent Mini-Player:**
   * Persistent playback bar across Home, Search, and Library views.
   * One-click expansion into the Fullscreen Now Playing screen.
 
@@ -54,8 +54,7 @@ An independent, television-tailored music application inspired by the open-sourc
    * Restart your TV (hold the Power button on the remote until the TV turns off and on again).
 
 2. **Locate the `.wgt` Package:**
-   * Use the pre-built `laya-tv.wgt` generated in this folder:
-     `C:\Users\gamin\.gemini\antigravity\scratch\laya-tizen\laya-tv.wgt`
+   * Use the pre-built `laya-tv.wgt` in the root of this repository.
 
 3. **Install with Apps2Samsung:**
    * Open **Apps2Samsung** on your PC.
